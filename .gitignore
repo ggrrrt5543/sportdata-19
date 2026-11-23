@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# сырые ответы API: 62 файла, ~3 МБ. Качаются заново, в репозитории не нужны
+json/*.json
+
+# архивы и служебное
+*.zip
+from_agent/
+samples/_out/
+
+# системный мусор
+Thumbs.db
+desktop.ini
+.DS_Store
