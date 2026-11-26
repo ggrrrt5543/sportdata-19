@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Приоритеты турниров по версии SofaScore">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4361ee"/>
+      <stop offset="100%" stop-color="#4cc9f0"/>
+    </linearGradient>
+    <linearGradient id="barbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12263f"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="470" rx="14" fill="#0b1727"/>
+
+  <text x="36" y="52" fill="#e6f1ff" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">
+    Номер приоритета из SofaScore
+  </text>
+  <text x="36" y="78" fill="#7d8fa3" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+    номер есть только у 9 турниров из 83 - остальные грузятся последними
+  </text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#cfe3f7">
+    <text x="36" y="128">Olympic Games</text>
+    <rect x="300" y="110" width="600" height="22" rx="6" fill="url(#barbg)"/>
+    <rect x="300" y="110" width="600" height="22" rx="6" fill="url(#bar)"/>
+    <text x="918" y="128" fill="#4cc9f0" font-weight="700">30</text>
+
+    <text x="36" y="164">Olympic Games Women</text>
+    <rect x="300" y="146" width="600" height="22" rx="6" fill="url(#barbg)"/>
+    <rect x="300" y="146" width="520" height="22" rx="6" fill="url(#bar)"/>
+    <text x="838" y="164" fill="#4cc9f0" font-weight="700">26</text>
+
+    <text x="36" y="200">NHL</text>
+    <rect x="300" y="182" width="600" height="22" rx="6" fill="url(#barbg)"/>
+    <rect x="300" y="182" width="400" height="22" rx="6" fill="url(#bar)"/>
+    <text x="718" y="200" fill="#4cc9f0" font-weight="700">20</text>
+
+    <text x="36" y="236">KHL</text>
+    <rect x="300" y="218" width="600" height="22" rx="6" fill="url(#barbg)"/>
+    <rect x="300" y="218" width="340" height="22" rx="6" fill="url(#bar)"/>
+    <text x="658" y="236" fill="#4cc9f0" font-weight="700">17</text>
+
+    <text x="36" y="272">DEL</text>
+    <rect x="300" y="254" width="600" height="22" rx="6" fill="url(#barbg)"/>
+    <rect x="300" y="254" width="300" height="22" rx="6" fill="url(#bar)"/>
+    <text x="618" y="272" fill="#4cc9f0" font-weight="700">15</text>
+
+    <text x="36" y="308">SHL</text>
+    <rect x="300" y="290" width="600" height="22" rx="6" fill="url(#barbg)"/>
+    <rect x="300" y="290" width="240" height="22" rx="6" fill="url(#bar)"/>
+    <text x="558" y="308" fill="#4cc9f0" font-weight="700">12</text>
+
+    <text x="36" y="344">Liiga</text>
+    <rect x="300" y="326" width="600" height="22" rx="6" fill="url(#barbg)"/>
+    <rect x="300" y="326" width="180" height="22" rx="6" fill="url(#bar)"/>
+    <text x="498" y="344" fill="#4cc9f0" font-weight="700">9</text>
+
+    <text x="36" y="380">Extraliga</text>
+    <rect x="300" y="362" width="600" height="22" rx="6" fill="url(#barbg)"/>
+    <rect x="300" y="362" width="140" height="22" rx="6" fill="url(#bar)"/>
+    <text x="458" y="380" fill="#4cc9f0" font-weight="700">7</text>
+
+    <text x="36" y="416">NHL Preseason</text>
+    <rect x="300" y="398" width="600" height="22" rx="6" fill="url(#barbg)"/>
+    <rect x="300" y="398" width="60" height="22" rx="6" fill="url(#bar)"/>
+    <text x="378" y="416" fill="#4cc9f0" font-weight="700">3</text>
+  </g>
+
+  <text x="964" y="450" fill="#5b6b7c" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="end">
+    максимум 30 · 9 из 83 лиг
+  </text>
+</svg>
