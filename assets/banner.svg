@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="SPORTDATA-19 - хоккей, приоритезация турниров">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1727"/>
+      <stop offset="55%" stop-color="#102a43"/>
+      <stop offset="100%" stop-color="#0b3d5c"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4cc9f0"/>
+      <stop offset="100%" stop-color="#4361ee"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <g opacity="0.10" stroke="#7dd3fc" stroke-width="1">
+    <line x1="0" y1="70" x2="1200" y2="70"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="300" y1="0" x2="300" y2="280"/>
+    <line x1="900" y1="0" x2="900" y2="280"/>
+  </g>
+
+  <rect x="0" y="252" width="1200" height="4" fill="url(#line)"/>
+
+  <text x="70" y="118" fill="#e6f1ff" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700">
+    SPORTDATA-19 · хоккей
+  </text>
+  <text x="70" y="168" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="26">
+    приоритезация турниров: SofaScore API → наша база
+  </text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#7dd3fc">
+    <text x="70" y="222">83 id в базе</text>
+    <text x="270" y="222">81 сопоставлено (97,6%)</text>
+    <text x="560" y="222">9 турниров с номером</text>
+    <text x="860" y="222">62 запроса к API</text>
+  </g>
+</svg>
