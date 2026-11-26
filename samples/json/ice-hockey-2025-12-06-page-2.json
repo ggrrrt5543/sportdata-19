@@ -1,0 +1,29 @@
+{
+  "scheduled": [
+    {
+      "tournament": {
+        "name": "NHL",
+        "priority": 700,
+        "category": { "name": "USA", "priority": 20 },
+        "uniqueTournament": { "id": 5678, "name": "NHL", "userCount": 990000 }
+      }
+    },
+    {
+      "tournament": {
+        "name": "KHL",
+        "priority": 613,
+        "category": { "name": "Russia", "priority": 12 },
+        "uniqueTournament": { "id": 1234, "name": "KHL", "userCount": 45000 }
+      }
+    },
+    {
+      "tournament": {
+        "name": "Random League",
+        "priority": 600,
+        "category": { "name": "Finland", "priority": 5 },
+        "uniqueTournament": { "id": 4444, "name": "Random League", "userCount": 3000 }
+      }
+    }
+  ],
+  "hasNextPage": true
+}

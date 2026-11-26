@@ -1,0 +1,29 @@
+{
+  "scheduled": [
+    {
+      "tournament": {
+        "name": "KHL",
+        "priority": 615,
+        "category": { "name": "Russia", "priority": 12 },
+        "uniqueTournament": { "id": 1234, "name": "KHL", "userCount": 45000 }
+      }
+    },
+    {
+      "tournament": {
+        "name": "SHL",
+        "priority": 540,
+        "category": { "name": "Sweden", "priority": 9 },
+        "uniqueTournament": { "id": 9012, "name": "SHL", "userCount": 21000 }
+      }
+    },
+    {
+      "tournament": {
+        "name": "Some Cup",
+        "priority": 0,
+        "category": { "name": "Russia", "priority": 3 },
+        "uniqueTournament": { "id": 5555, "name": "Some Cup", "userCount": 900 }
+      }
+    }
+  ],
+  "hasNextPage": true
+}

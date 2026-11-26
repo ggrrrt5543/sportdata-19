@@ -1,0 +1,29 @@
+{
+  "scheduled": [
+    {
+      "tournament": {
+        "name": "KHL",
+        "priority": 620,
+        "category": { "name": "Russia", "priority": 12 },
+        "uniqueTournament": { "id": 1234, "name": "KHL", "userCount": 45000 }
+      }
+    },
+    {
+      "tournament": {
+        "name": "Liiga",
+        "priority": 500,
+        "category": { "name": "Finland", "priority": 5 },
+        "uniqueTournament": { "id": 3456, "name": "Liiga", "userCount": 15000 }
+      }
+    },
+    {
+      "tournament": {
+        "name": "Junior League",
+        "priority": 0,
+        "category": { "name": "Finland", "priority": 2 },
+        "uniqueTournament": { "id": 8888, "name": "Junior League", "userCount": 120 }
+      }
+    }
+  ],
+  "hasNextPage": false
+}
