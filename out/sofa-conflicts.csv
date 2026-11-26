@@ -1,0 +1,10 @@
+﻿tournament_id;name;priority;priority_seen;days_seen
+272;Olympic Games;30;27,28,29;3
+273;Olympic Games Women;26;23,24;6
+234;NHL;20;19;41
+268;KHL;17;16;40
+225;DEL;15;14;19
+261;SHL;12;11;24
+134;Liiga;9;8;38
+237;Extraliga;7;6;24
+3;IIHF World Championship;2;1;3
