@@ -1,0 +1,95 @@
+﻿sport;tournament_id;name;priority;priority_seen;days_seen;first_seen;last_seen;categories;name_ru_sofa
+ice-hockey;272;Olympic Games;30;27,28,29;3;2026-02-12;2026-02-20;International;Олимпийские игры
+ice-hockey;273;Olympic Games Women;26;23,24;6;2026-02-04;2026-02-20;International;Олимпийские игры среди женщин
+ice-hockey;234;NHL;20;19;41;2025-12-02;2026-11-24;North America;НХЛ
+ice-hockey;268;KHL;17;16;40;2025-12-02;2026-11-24;Russia;КХЛ
+ice-hockey;225;DEL;15;14;19;2025-12-06;2026-11-24;Germany;ДЕЛ
+ice-hockey;261;SHL;12;11;24;2025-12-06;2026-11-24;Sweden;ШХЛ
+ice-hockey;134;Liiga;9;8;38;2025-12-03;2026-11-24;Finland;Лиига
+ice-hockey;237;Extraliga;7;6;24;2025-12-03;2026-11-24;Czech Republic;Экстралига
+ice-hockey;957;NHL Preseason;3;;1;2026-09-19;2026-09-19;North America;Предсезонные игры НХЛ
+ice-hockey;3;IIHF World Championship;2;1;3;2026-05-16;2026-05-24;International;Чемпионат мира ИИХФ
+ice-hockey;1022;World Championship, Div I, Group B;0;;3;2026-05-02;2026-05-05;International;Чемпионат мира, Дивизион I, Группа B
+ice-hockey;1040;U18 World Championship, Division I, Group B;0;;1;2026-05-02;2026-05-02;International;Чемпионат мира до 18 лет, Дивизион I, Группа B
+ice-hockey;1042;U18 World Championship;0;;2;2026-05-02;2026-05-03;International;Чемпионат мира до 18 лет
+ice-hockey;10509;Asia League;0;;20;2025-12-06;2026-11-03;International;Азиатская лига
+ice-hockey;10532;OHL Baltic Championship;0;;27;2025-12-03;2026-11-24;Latvia;Латвийская хоккейная лига
+ice-hockey;11059;Australian Ice Hockey League;0;;13;2026-05-02;2026-08-15;Australia;Австралийская хоккейная лига
+ice-hockey;11133;NZIHL;0;;8;2026-05-16;2026-07-18;New Zealand;NZIHL
+ice-hockey;1141;VHL;0;;44;2025-12-02;2026-11-24;Russia;ВХЛ
+ice-hockey;1159;MHL;0;;42;2025-12-02;2026-11-24;Russia;МХЛ
+ice-hockey;11675;U20 World Championship, Div II, Group B;0;;1;2026-01-24;2026-01-24;International;Чемпионат мира до 20 лет, Дивизион II, Группа B
+ice-hockey;11676;U20 World Championship, Div III;0;;1;2026-01-24;2026-01-24;International;Чемпионат мира до 20 лет, Дивизион III
+ice-hockey;11677;U20 World Championship, Div II, Group A;0;;4;2026-01-03;2026-01-07;International;Чемпионат мира до 20 лет, Дивизион II, Группа A
+ice-hockey;1213;U20 World Championship, Div I, Group A;0;;2;2025-12-06;2025-12-07;International;Чемпионат мира до 20 лет, Дивизион I, Группа A
+ice-hockey;1215;U20 World Championship, Div I, Group B;0;;1;2025-12-07;2025-12-07;International;Чемпионат мира до 20 лет, Дивизион I, Группа B
+ice-hockey;128;National League A;0;;22;2025-12-03;2026-11-24;Switzerland;Национальная лига A
+ice-hockey;129;Swiss League;0;;30;2025-12-02;2026-11-24;Switzerland;Швейцарская лига
+ice-hockey;13449;World Championship, Div II, Group B;0;;2;2026-04-05;2026-04-07;International;Чемпионат мира, Дивизион II, Группа B
+ice-hockey;13595;CHL Memorial Cup;0;;1;2026-05-24;2026-05-24;Canada;Кубок памяти CHL
+ice-hockey;1370;Extraliga;0;;29;2025-12-02;2026-11-24;Belarus;Экстралига
+ice-hockey;14099;Vysshaya League;0;;33;2025-12-02;2026-11-24;Kazakhstan;Высшая лига
+ice-hockey;14191;QMJHL;0;;32;2025-12-06;2026-11-07;Canada;QMJHL
+ice-hockey;14285;NCAA Men;0;;24;2025-12-02;2026-11-24;USA;NCAA среди мужчин
+ice-hockey;14317;NCAA Women;0;;29;2025-12-02;2026-11-24;USA;NCAA среди женщин
+ice-hockey;1442;Elite League;0;;23;2025-12-06;2026-11-07;United Kingdom;Элитная лига
+ice-hockey;1454;OHL;0;;33;2025-12-02;2026-11-07;Canada;OHL
+ice-hockey;1490;SHL;0;;25;2025-12-02;2026-11-24;Slovakia;SHL
+ice-hockey;1550;Coupe de France;0;;4;2026-01-06;2026-11-24;France;Кубок Франции
+ice-hockey;16536;SPHL;0;;21;2025-12-06;2026-11-07;USA;SPHL
+ice-hockey;17023;Auroraliiga;0;;17;2025-12-03;2026-11-01;Finland;Ауроралига
+ice-hockey;17091;Salei Cup;0;;8;2026-08-01;2026-09-06;Belarus;Кубок Салея
+ice-hockey;17188;ECHL;0;;40;2025-12-03;2026-11-24;North America;ECHL
+ice-hockey;18335;WHL;0;;22;2025-12-02;2026-11-24;Russia;WHL
+ice-hockey;1880;SDHL;0;;14;2025-12-03;2026-11-24;Sweden;SDHL
+ice-hockey;20063;Suomi-sarja;0;;22;2025-12-03;2026-11-01;Finland;Суоми-серия
+ice-hockey;20064;Oberliga;0;;32;2025-12-02;2026-11-24;Germany;Оберлига
+ice-hockey;2050;AHL All Star Game;0;;1;2026-02-12;2026-02-12;North America;Матч всех звезд AHL
+ice-hockey;2062;ICE Young Stars League;0;;21;2025-12-03;2026-11-01;Austria;Лига молодых звезд ICE
+ice-hockey;21727;Professional Women's Hockey League;0;;23;2025-12-02;2026-05-20;North America;Профессиональная лига женского хоккея
+ice-hockey;21764;International Friendly Games, Women;0;;4;2026-02-07;2026-10-04;International;Международные товарищеские игры, женщины
+ice-hockey;236;Tipsport Liga;0;;25;2025-12-06;2026-11-24;Slovakia;Лига Tipsport
+ice-hockey;24091;Euro Hockey Tour, Women;0;;3;2026-10-03;2026-11-01;International;Еврохоккейный тур, женщины
+ice-hockey;24110;FPHL;0;;20;2025-12-06;2026-11-07;USA;FPHL
+ice-hockey;243;Polska Hokej Liga;0;;24;2025-12-02;2026-11-24;Poland;Польская хоккейная лига
+ice-hockey;24549;U20 Nationell;0;;24;2025-12-03;2026-11-01;Sweden;до 20 лет Nationell
+ice-hockey;25486;Division 1;0;;27;2025-12-02;2026-11-07;France;Дивизион 1
+ice-hockey;256;ICE Hockey League;0;;21;2025-12-03;2026-11-01;Austria;Лига хоккея ИСЕ
+ice-hockey;257;Metal Ligaen;0;;32;2025-12-02;2026-11-24;Denmark;Метал Лигаен
+ice-hockey;259;Mestis;0;;29;2025-12-02;2026-11-01;Finland;Местис
+ice-hockey;260;Elitehockeyligaen;0;;23;2025-12-02;2026-11-24;Norway;Элитная хоккейная лига
+ice-hockey;267;DEL 2;0;;20;2025-12-06;2026-11-01;Germany;ДЕЛ 2
+ice-hockey;28550;Slovensky Pohar;0;;1;2026-02-04;2026-02-04;Slovakia;Словацкий Кубок
+ice-hockey;28688;Challenge Cup;0;;7;2026-02-12;2026-11-07;United Kingdom;Кубок Челлендж
+ice-hockey;28712;U20 SM Sarja;0;;23;2025-12-03;2026-11-01;Finland;до 20 лет SM Сарья
+ice-hockey;28725;Kazakhstan Cup;0;;1;2026-08-15;2026-08-15;Kazakhstan;Кубок Казахстана
+ice-hockey;28726;2. Liga;0;;28;2025-12-03;2026-11-07;Czech Republic;2. Лига
+ice-hockey;28753;U21 Elit;0;;22;2025-12-03;2026-10-04;Switzerland;до 21 года Элит
+ice-hockey;28754;U20 Extraliga Junioru;0;;26;2025-12-02;2026-11-24;Czech Republic;до 20 лет Экстралига Юниоров
+ice-hockey;28880;U20 Extraliga Juniorov;0;;20;2025-12-03;2026-11-01;Slovakia;до 20 лет Экстралига Юниоров
+ice-hockey;28901;U20 Elite;0;;19;2026-01-03;2026-11-24;Norway;до 20 лет Элит
+ice-hockey;29244;2. SHL;0;;17;2025-12-06;2026-11-07;Slovakia;2. SHL
+ice-hockey;30576;University League;0;;20;2025-12-02;2026-11-24;Czech Republic;Университетская лига
+ice-hockey;30690;European Cup of Nations;0;;4;2026-02-07;2026-11-07;International;Европейский Кубок Наций
+ice-hockey;31814;U20 World Championship, Division III, Group B;0;;1;2026-01-24;2026-01-24;International;до 20 лет Чемпионат мира, Дивизион III, Группа B
+ice-hockey;320;World Championship, Div I, Group A;0;;4;2026-05-02;2026-05-06;International;Чемпионат мира, Дивизион I, Группа A
+ice-hockey;386;Continental Cup;0;;1;2026-01-14;2026-01-14;International;Континентальный кубок
+ice-hockey;39090;Superpuchar Polski;0;;1;2026-11-24;2026-11-24;Poland;
+ice-hockey;39833;IIHF  Asia Championship;0;;2;2026-11-04;2026-11-07;International;
+ice-hockey;416;HockeyAllsvenskan;0;;27;2025-12-03;2026-11-07;Sweden;Хоккейная Аллсвенскан
+ice-hockey;428;World Championship Women;0;;1;2026-11-07;2026-11-07;International;Чемпионат мира среди женщин
+ice-hockey;467;Euro Hockey Tour;0;;4;2026-05-02;2026-11-07;International;Еврохоккейный тур
+ice-hockey;494;Champions Hockey League;0;;9;2025-12-02;2026-10-07;International;Лига чемпионов по хоккею
+ice-hockey;599;Ligue Magnus;0;;23;2025-12-02;2026-10-04;France;Лига Магнус
+ice-hockey;714;HockeyEttan;0;;28;2025-12-03;2026-11-07;Sweden;ХоккейЭттан
+ice-hockey;735;Maxa Liga;0;;27;2025-12-02;2026-11-24;Czech Republic;Лига Maxa
+ice-hockey;769;U20 World Championship;0;;3;2026-01-03;2026-01-06;International;Чемпионат мира до 20 лет
+ice-hockey;828;1st Division;0;;21;2025-12-03;2026-11-01;Norway;Дивизион 1
+ice-hockey;844;AHL;0;;43;2025-12-02;2026-11-24;North America;АHL
+ice-hockey;863;Deutschland Cup;0;;1;2026-11-07;2026-11-07;International;Кубок Германии
+ice-hockey;869;KHL All Star Game;0;;2;2026-02-07;2026-02-08;Russia;Матч всех звезд КХЛ
+ice-hockey;873;Int. Friendly Games;0;;4;2026-02-04;2026-05-06;International;Международные товарищеские игры
+ice-hockey;919;Club Friendly Games;0;;10;2026-07-18;2026-09-06;International;Товарищеские игры клубов
+ice-hockey;9342;Alps Hockey League;0;;29;2025-12-03;2026-11-24;International;Лига хоккея Альп
+ice-hockey;9462;Erste Liga;0;;14;2025-12-02;2026-11-01;International;Эрсте Лига
+ice-hockey;9475;WHL;0;;39;2025-12-02;2026-11-24;Canada;WHL
