@@ -1,0 +1,84 @@
+﻿sport;tournament_id;name_en;name_ru;priority;priority_source
+ice-hockey;828;1st Division;1-й дивизион;0;sofascore
+ice-hockey;28726;2. Liga;2-я лига;0;sofascore
+ice-hockey;29244;2. SHL;2-я шведская хоккейная лига;0;sofascore
+ice-hockey;844;AHL;АХЛ;0;sofascore
+ice-hockey;9342;Alps Hockey League;Альпийская хоккейная лига;0;sofascore
+ice-hockey;10509;Asia League;Азиатская хоккейная лига;0;sofascore
+ice-hockey;17023;Auroraliiga;Авроралига;0;sofascore
+ice-hockey;28688;Challenge Cup;Кубок вызова;0;sofascore
+ice-hockey;494;Champions Hockey League;Лига чемпионов по хоккею;0;sofascore
+ice-hockey;919;Club Friendlies;Товарищеские игры клубов;0;sofascore
+ice-hockey;386;Continental Cup;Континентальный кубок;0;sofascore
+ice-hockey;1550;Coupe de France;Кубок Франции;0;sofascore
+ice-hockey;225;DEL;DEL;15;sofascore
+ice-hockey;267;DEL 2;DEL 2;0;sofascore
+ice-hockey;863;Deutschland Cup;Кубок Германии;0;sofascore
+ice-hockey;25486;Division 1;Дивизион 1;0;sofascore
+ice-hockey;17188;ECHL;Хоккейная лига Восточного побережья (ECHL);0;sofascore
+ice-hockey;1442;Elite League;Элитная хоккейная лига (Великобритания);0;sofascore
+ice-hockey;260;Elitehockeyligaen;Элитхоккейлигаен;0;sofascore
+ice-hockey;9462;Erste Liga;Эрсте Лига;0;sofascore
+ice-hockey;467;Euro Hockey Tour;Еврохоккейтур;0;sofascore
+ice-hockey;24091;Euro Hockey Tour, Women;Еврохоккейтур (женщины);0;sofascore
+ice-hockey;30690;European Cup of Nations;Кубок европейских наций;0;sofascore
+ice-hockey;1370;Extraliga;Экстралига;0;sofascore
+ice-hockey;237;Extraliga;Экстралига;7;sofascore
+ice-hockey;24110;FPHL;Федеральная хоккейная лига (FPHL);0;sofascore
+ice-hockey;416;HockeyAllsvenskan;ХоккейАллсвенскан;0;sofascore
+ice-hockey;714;HockeyEttan;ХоккейЭттан;0;sofascore
+ice-hockey;29650;Hokiliiga;Хоккейная лига (Эстония);0;не найдено (0)
+ice-hockey;256;ICE Hockey League;ICE Хоккейная лига;0;sofascore
+ice-hockey;2062;ICE Young Stars League;Молодёжная лига ICE;0;sofascore
+ice-hockey;28886;IHL;IHL (Международная хоккейная лига);0;не найдено (0)
+ice-hockey;39833;IIHF  Asia Championship;Азиатский кубок ИИХФ;0;sofascore
+ice-hockey;873;Int. Friendly Games;Международные товарищеские игры;0;sofascore
+ice-hockey;21764;International Friendly Games, Women;Международные товарищеские игры, Женщины;0;sofascore
+ice-hockey;268;KHL;КХЛ;17;sofascore
+ice-hockey;869;KHL All Star Game;Матч всех звезд КХЛ;0;sofascore
+ice-hockey;599;Ligue Magnus;Лига Магнус;0;sofascore
+ice-hockey;134;Liiga;Лиига;9;sofascore
+ice-hockey;735;Maxa Liga;Макса Лига;0;sofascore
+ice-hockey;259;Mestis;Местис;0;sofascore
+ice-hockey;257;Metal Ligaen;Метал Лига;0;sofascore
+ice-hockey;1159;MHL;МХЛ;0;sofascore
+ice-hockey;128;National League A;Национальная лига A;0;sofascore
+ice-hockey;14285;NCAA Men;NCAA (мужчины);0;sofascore
+ice-hockey;14317;NCAA Women;NCAA (женщины);0;sofascore
+ice-hockey;234;NHL;НХЛ;20;sofascore
+ice-hockey;957;NHL Preseason;Предсезонные матчи НХЛ;3;sofascore
+ice-hockey;20064;Oberliga;Оберлига;0;sofascore
+ice-hockey;1454;OHL;Хоккейная лига Онтарио (OHL);0;sofascore
+ice-hockey;10532;OHL Baltic Championship;Латвийская хоккейная лига;0;sofascore
+ice-hockey;272;Olympic Games;Олимпийские игры;30;sofascore
+ice-hockey;273;Olympic Games Women;Олимпийские игры (женщины);26;sofascore
+ice-hockey;243;Polska Hokej Liga;Польская хоккейная лига;0;sofascore
+ice-hockey;21727;Professional Women's Hockey League;Профессиональная лига женского хоккея;0;sofascore
+ice-hockey;14191;QMJHL;Главная юниорская хоккейная лига Квебека (QMJHL);0;sofascore
+ice-hockey;17091;Salei Cup;Кубок Салея;0;sofascore
+ice-hockey;1880;SDHL;Шведская женская хоккейная лига (SDHL);0;sofascore
+ice-hockey;261;SHL;ШХЛ;12;sofascore
+ice-hockey;1490;SHL;Словацкая хоккейная лига (SHL);0;sofascore
+ice-hockey;28550;Slovensky Pohar;Словацкий Кубок;0;sofascore
+ice-hockey;16536;SPHL;Южная профессиональная хоккейная лига (SPHL);0;sofascore
+ice-hockey;20063;Suomi-sarja;Суоми-сарья;0;sofascore
+ice-hockey;39090;Superpuchar Polski;Суперкубок Польши;0;sofascore
+ice-hockey;129;Swiss League;Швейцарская лига;0;sofascore
+ice-hockey;236;Tipsport Liga;Типспорт Лига;0;sofascore
+ice-hockey;28901;U20 Elite;Элита U20;0;sofascore
+ice-hockey;28880;U20 Extraliga Juniorov;Экстралига юниоров U20;0;sofascore
+ice-hockey;28754;U20 Extraliga Junioru;Экстралига юниоров U20;0;sofascore
+ice-hockey;24549;U20 Nationell;Национальный чемпионат U20;0;sofascore
+ice-hockey;28712;U20 SM Sarja;SM-сарья U20;0;sofascore
+ice-hockey;769;U20 World Championship;Чемпионат мира до 20 лет;0;sofascore
+ice-hockey;11677;U20 World Championship, Div II, Group A;Чемпионат мира до 20 лет, Дивизион II, Группа A;0;sofascore
+ice-hockey;11675;U20 World Championship, Div II, Group B;Чемпионат мира до 20 лет, Дивизион II, Группа B;0;sofascore
+ice-hockey;11676;U20 World Championship, Div III;Чемпионат мира до 20 лет, Дивизион III;0;sofascore
+ice-hockey;31814;U20 World Championship, Division III, Group B;до 20 лет Чемпионат мира, Дивизион III, Группа B;0;sofascore
+ice-hockey;28753;U21 Elit;Элит U21;0;sofascore
+ice-hockey;30576;University League;Университетская лига;0;sofascore
+ice-hockey;1141;VHL;ВХЛ;0;sofascore
+ice-hockey;14099;Vysshaya League;Высшая лига;0;sofascore
+ice-hockey;9475;WHL;Западная хоккейная лига (WHL);0;sofascore
+ice-hockey;18335;WHL;Западная хоккейная лига (WHL);0;sofascore
+ice-hockey;428;World Championship Women;Чемпионат мира среди женщин;0;sofascore
