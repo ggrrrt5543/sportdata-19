@@ -1,33 +1,16 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="SPORTDATA-19 - хоккей, приоритезация турниров" width="100%">
-</div>
+![Хоккей — Приоритеты загрузки хоккейных турниров](assets/portfolio.svg)
 
-<p align="center">
-  <img alt="task" src="https://img.shields.io/badge/task-SPORTDATA--19-2F5597?style=for-the-badge">
-  <img alt="sport" src="https://img.shields.io/badge/sport-hockey-0b6e99?style=for-the-badge">
-  <img alt="source" src="https://img.shields.io/badge/data-SofaScore%20API-EF3E42?style=for-the-badge">
-  <img alt="status" src="https://img.shields.io/badge/status-in%20review-yellow?style=for-the-badge">
-</p>
+[Профиль](https://github.com/ggrrrt5543)　 /　 [Портфолио](https://ggrrrt5543.github.io/ggrrrt5543/)　 /　 [Обсудить проект](https://github.com/ggrrrt5543/sportdata-19/issues)
 
-<p align="center">
-  <img alt="python" src="https://img.shields.io/badge/python-3.9%2B-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-  <img alt="csv" src="https://img.shields.io/badge/output-CSV-2b6cb0?style=for-the-badge&logo=files&logoColor=white">
-  <img alt="xlsx" src="https://img.shields.io/badge/output-XLSX-1d6f42?style=for-the-badge&logo=microsoftexcel&logoColor=white">
-  <img alt="git" src="https://img.shields.io/badge/git-ready-F05032?style=for-the-badge&logo=git&logoColor=white">
-</p>
-
-<p align="center">
-  <img alt="rows" src="https://img.shields.io/badge/rows%20in%20file-81-brightgreen?style=flat-square">
-  <img alt="matched" src="https://img.shields.io/badge/matched-81%2F83%20(97.6%25)-blue?style=flat-square">
-  <img alt="zero" src="https://img.shields.io/badge/zero%20priority-72-lightgrey?style=flat-square">
-  <img alt="requests" src="https://img.shields.io/badge/api%20requests-62-blueviolet?style=flat-square">
-  <img alt="not found" src="https://img.shields.io/badge/not%20found-2-orange?style=flat-square">
-</p>
+# SPORTDATA-19 — хоккей
 
 > [!NOTE]
 > **Коротко.** Моя работа по задаче **SPORTDATA-19** в трекере. Собрал таблицу, по которой
 > в базу заливают номера приоритетов хоккейных лиг - что грузить первым, что последним.
 > Базу **не менял**, только читал. Ниже - что получилось, как считал и где накосячил.
+
+> [!WARNING]
+> В [примере за 3 декабря 2025 года](samples/json/ice-hockey-2025-12-03-page-1.json) сохранена HTML-страница Forbidden. Исключите этот файл при загрузке JSON.
 
 ## Содержание
 - [Статус работы](#статус-работы)
